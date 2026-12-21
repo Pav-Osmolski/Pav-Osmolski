@@ -9,8 +9,6 @@
 
 <p align="center"><strong>Web by trade. Open source by habit. Occasionally lost in graphics APIs.</strong></p>
 
-<br>
-
 ## About me
 
 I'm a UK-based senior developer focused on **front-end engineering, full-stack web development and polished user experiences**. My day-to-day stack centres on JavaScript, React, Vue, PHP, WordPress and the modern web.
@@ -21,128 +19,43 @@ Outside conventional web development, I build and maintain open-source software 
 
 ## Toolbox
 
-<table align="center">
-<tr>
-<td valign="top" width="33%">
+<p>
+  <img align="left" src="./assets/toolbox/frontend.svg" width="40" height="40" alt="">
+  <strong>Front end</strong><br>
+  JavaScript · TypeScript · React · Vue · HTML5 · CSS3 · Bootstrap · Accessibility · Responsive UI
+</p>
 
-**Front end**
+<p>
+  <img align="left" src="./assets/toolbox/backend.svg" width="40" height="40" alt="">
+  <strong>Back end &amp; CMS</strong><br>
+  PHP · Laravel · WordPress · MySQL · REST APIs · Data integration
+</p>
 
-`JavaScript` `TypeScript` `React` `Vue`  
-`HTML5` `CSS3` `Bootstrap`  
-`Accessibility` `Responsive UI`
+<p>
+  <img align="left" src="./assets/toolbox/graphics.svg" width="40" height="40" alt="">
+  <strong>Desktop &amp; graphics</strong><br>
+  C# · .NET · C++ · Direct3D · Vulkan · ReShade API
+</p>
 
-</td>
-<td valign="top" width="33%">
-
-**Back end & CMS**
-
-`PHP` `WordPress` `Laravel`  
-`MySQL` `REST APIs`  
-`Data integration`
-
-</td>
-<td valign="top" width="33%">
-
-**Engineering & tooling**
-
-`C++` `C#` `Git`  
-`GitHub Actions` `CI/CD`  
-`Direct3D` `Vulkan` `ReShade API`
-
-</td>
-</tr>
-</table>
+<p>
+  <img align="left" src="./assets/toolbox/workflow.svg" width="40" height="40" alt="">
+  <strong>Version control &amp; automation</strong><br>
+  Git · GitHub Actions · CI/CD
+</p>
 
 ## Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<a href="https://github.com/Pav-Osmolski/DS4Windows"><img src="./assets/banners/DS4Windows.webp" width="100%" alt="DS4Windows banner"></a>
 
-<a href="https://github.com/Pav-Osmolski/DS4Windows">
-  <img src="./assets/projects/DS4Windows.jpg" width="100%" alt="DS4Windows social preview">
-</a>
+**[DS4Windows](https://github.com/Pav-Osmolski/DS4Windows)** · Per-game controller profiles, gyro aiming and adaptive triggers on Windows.
 
-### [DS4Windows](https://github.com/Pav-Osmolski/DS4Windows)
+<a href="https://github.com/Pav-Osmolski/ReshadeEffectShaderToggler"><img src="./assets/banners/REST.webp" width="100%" alt="REST Enhanced – ReShade Effect Shader Toggler banner"></a>
 
-A modernised **Windows controller remapping application** with per-game profiles, gyro aiming, advanced haptics and adaptive triggers, alongside a redesigned interface and improved diagnostics.
+**[REST Enhanced](https://github.com/Pav-Osmolski/ReshadeEffectShaderToggler)** · Precise control over where ReShade effects run in Direct3D 11 and Vulkan.
 
-**`C#` `.NET` `UI/UX` `GitHub Actions`**
+<a href="https://github.com/Pav-Osmolski/DarkOneJSP3"><img src="./assets/banners/DarkOneJSP3.webp" width="100%" alt="DarkOneJSP3 banner"></a>
 
-[View project →](https://github.com/Pav-Osmolski/DS4Windows)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/Pav-Osmolski/DarkOneJSP3">
-  <img src="./assets/projects/DarkOneJSP3.jpg" width="100%" alt="DarkOneJSP3 social preview">
-</a>
-
-### [DarkOneJSP3](https://github.com/Pav-Osmolski/DarkOneJSP3)
-
-A modern x64 continuation of tedGo's **DarkOne foobar2000 theme**, rebuilt around **Columns UI, JScript Panel 3 and JSplitter**, with deeper customisation and modern theme management.
-
-**`JavaScript` `JScript Panel 3` `JSplitter` `UI/UX`**
-
-[View project →](https://github.com/Pav-Osmolski/DarkOneJSP3)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/Pav-Osmolski/AMPBoard">
-  <img src="./assets/projects/AMPBoard.jpg" width="100%" alt="AMPBoard social preview">
-</a>
-
-### [AMPBoard](https://github.com/Pav-Osmolski/AMPBoard)
-
-A modern localhost and remote dashboard for **XAMPP, LAMP and MAMP** development environments, with project discovery, live system stats, configuration tools and a responsive administration interface.
-
-**`PHP` `JavaScript` `MySQL` `Apache`**
-
-[View project →](https://github.com/Pav-Osmolski/AMPBoard)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/Pav-Osmolski/ReshadeEffectShaderToggler">
-  <img src="./assets/projects/REST.jpg" width="100%" alt="ReShade Effect Shader Toggler Enhanced social preview">
-</a>
-
-### [ReShade Effect Shader Toggler Enhanced](https://github.com/Pav-Osmolski/ReshadeEffectShaderToggler)
-
-An extensively developed version of **REST for ReShade 6.8+**, with fine-grained rendering-pipeline injection across **Direct3D 11 and Vulkan**, including upscaled paths such as DLSS.
-
-**`C++` `Direct3D 11` `Vulkan` `ReShade API`**
-
-[View project →](https://github.com/Pav-Osmolski/ReshadeEffectShaderToggler)
-
-</td>
-</tr>
-
-<!--
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/Pav-Osmolski/ERModsMerger">
-  <img src="./assets/projects/ERModsMerger.jpg" width="100%" alt="ERModsMerger social preview">
-</a>
-
-### [ERModsMerger](https://github.com/Pav-Osmolski/ERModsMerger)
-
-A modernised **Elden Ring regulation and CSV parameter merging utility** with version-aware merging, semantic PARAM conflict handling, validation tooling and automated releases.
-
-**`C#` `.NET` `Data processing` `GitHub Actions`**
-
-[View project →](https://github.com/Pav-Osmolski/ERModsMerger)
-
-</td>
-</tr>
--->
-
-</table>
+**[DarkOneJSP3](https://github.com/Pav-Osmolski/DarkOneJSP3)** · A 64-bit revival of tedGo’s DarkOne theme for foobar2000, built on Columns UI.
 
 ## What I care about
 
