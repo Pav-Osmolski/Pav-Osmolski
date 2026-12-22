@@ -21,26 +21,32 @@ Outside conventional web development, I build and maintain open-source software 
 
 <p>
   <img align="left" src="./assets/toolbox/frontend.svg" width="40" height="40" alt="">
-  <strong>Front end</strong><br>
-  JavaScript · TypeScript · React · Vue · HTML5 · CSS3 · Bootstrap · Accessibility · Responsive UI
+  <strong>Front-end engineering</strong><br>
+  JavaScript · TypeScript · React · Vue · HTML5 · CSS3 · Sass/SCSS · Bootstrap · Accessibility (WCAG) · Core Web Vitals
 </p>
 
 <p>
   <img align="left" src="./assets/toolbox/backend.svg" width="40" height="40" alt="">
   <strong>Back end &amp; CMS</strong><br>
-  PHP · Laravel · WordPress · MySQL · REST APIs · Data integration
+  PHP · Laravel · WordPress · Gutenberg · Custom plugins · WooCommerce · MySQL/MariaDB · REST API integrations
 </p>
 
 <p>
   <img align="left" src="./assets/toolbox/graphics.svg" width="40" height="40" alt="">
-  <strong>Desktop &amp; graphics</strong><br>
-  C# · .NET · C++ · Direct3D · Vulkan · ReShade API
+  <strong>Desktop, audio &amp; graphics</strong><br>
+  C# · .NET · C++ · Direct3D 9–12 · Vulkan · ReShade API · foobar2000 · Audio engineering
 </p>
 
 <p>
   <img align="left" src="./assets/toolbox/workflow.svg" width="40" height="40" alt="">
-  <strong>Version control &amp; automation</strong><br>
-  Git · GitHub Actions · CI/CD
+  <strong>Development &amp; deployment</strong><br>
+  Git · GitHub Actions · CI/CD · Docker · Webpack · npm · Composer · WP-CLI · Pantheon · Automated testing
+</p>
+
+<p>
+  <img align="left" src="./assets/toolbox/ai.svg" width="40" height="40" alt="">
+  <strong>AI-assisted engineering &amp; automation</strong><br>
+  Claude Code · OpenAI Codex · ChatGPT · Agentic workflows · Context engineering · MCP · AI-assisted code review
 </p>
 
 ## Selected work
