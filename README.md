@@ -51,7 +51,7 @@ Outside conventional web development, I build and maintain open-source software 
 
 <a href="https://github.com/Pav-Osmolski/ReshadeEffectShaderToggler"><img src="./assets/banners/REST.webp" width="100%" alt="REST Enhanced – ReShade Effect Shader Toggler banner"></a>
 
-**[REST Enhanced](https://github.com/Pav-Osmolski/ReshadeEffectShaderToggler)** · Precise control over where ReShade effects run in Direct3D 11 and Vulkan.
+**[REST Enhanced](https://github.com/Pav-Osmolski/ReshadeEffectShaderToggler)** · Precise control over where ReShade effects run in Direct3D 9–12 and Vulkan.
 
 <a href="https://github.com/Pav-Osmolski/DarkOneJSP3"><img src="./assets/banners/DarkOneJSP3.webp" width="100%" alt="DarkOneJSP3 banner"></a>
 
